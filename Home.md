@@ -4,7 +4,7 @@ This is documention on the entirety of the Adventurer's Beyond Mod. So if you fi
 
 ## **Basics**
 ***
-###[Getting Started](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Getting-Started)
+[###Getting Started](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Getting-Started)
 A quick overview of the mod.
 
 ## **The Overworld**
