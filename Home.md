@@ -2,6 +2,16 @@ Welcome to the Adventurer's Beyond Wiki!
 ![image](https://github.com/JK6007/Adventurer-s-Beyond-Wiki/assets/98186921/c1faada2-be29-4988-b08e-acb88b686713)
 This is documention on the entirety of the Adventurer's Beyond Mod. So if you find yourself lost or confused make sure to look around for any awnsers you may have!
 
+### **Basics**
 ***
-### Getting Started
+### **The Overworld**
+***
+### **The Nether**
+***
+### **The End**
+***
+### **Mythica, The Shattered Dimension**
+***
+### **Mechanics**
+***
 
