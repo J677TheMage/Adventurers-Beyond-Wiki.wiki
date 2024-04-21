@@ -1,7 +1,7 @@
-About
-Overworld
-Nether
-End
-Mythica
-Mechanics
-Bosses
+.About
+.Overworld
+.Nether
+.End
+.Mythica
+.Mechanics
+.Bosses
