@@ -7,12 +7,11 @@ This is documention on the entirety of the Adventurer's Beyond Mod. So if you fi
 ### [Getting Started](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Basics#getting-started)
 A quick overview of the mod.
 
-## **The Overworld(https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#overworld)**
+## **The Overworld**(https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#overworld)
 Changes and additions to the Overworld Dimension
-***
+**
 ### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#biomes)
-
-
+***
 ## **The Nether**
 ***
 ## **The End**
