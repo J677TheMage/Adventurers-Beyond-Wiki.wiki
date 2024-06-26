@@ -9,6 +9,9 @@ A quick overview of the mod.
 
 ## **The Overworld**
 ***
+### [Getting Started](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#overworld)
+Changes and additions to the Overworld Dimension
+
 ## **The Nether**
 ***
 ## **The End**
