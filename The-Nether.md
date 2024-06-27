@@ -32,22 +32,22 @@ Dropped by Inflameds, Molten Fragments can be used to awaken a once dormant prot
 
 # Mobs
 
-### Piglin Explorer
+### Piglin Explorer![Piglin Explorer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/0c643684-d99a-4eb8-aed6-26102474f5d2)
 Health ♥ : 20 | Attack 🗡 : 2
 
 Found in Nether Mines, these are the remenants of the Piglins that mined all of the Nether's orginal Netherite. They wield golden pickaxes and will attack on sight. Killing one may make it drop the golden treasure it has in its pack.
 
-### Crimson Warrior
+### Crimson Warrior![Crimson Warrior Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/02cdb823-38c2-483c-80fa-15d80c2035ce)
 Health ♥ : 50 | Attack 🗡 : 7
 
 The guardians of a huge bastion fortress known as the Nether Citadel. They stay at their posts unless they spot a intruder; If their target dies or gets out of range, they will try to return to the place they where stationed.
 
-### Inflamed
+### Inflamed![Inflamed Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/32995ded-8592-41af-bcff-3f50c96c8b97)
 Health ♥ : 20 | Attack 🗡 : 3
 
-A blaze like creature that spawns in the Nether Citadel. They used there clubbed tails to attack any intruders to their fortress. When defeated there is a chance for them to drop Molten Fragments, these can be used
+A blaze like creature that spawns in the Nether Citadel. They used there clubbed tails to attack any intruders to their fortress. When defeated there is a chance for them to drop Molten Fragments, these can be used to awkaken the Rekindled Protector.
 
-## Boss: Rekindled Protector 
+## Boss: Rekindled Protector![Rekindled Protector Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/a6e2b96a-70cd-49ae-81ee-86ebe5fec076)
 Health ♥ : 500 | Attack 🗡 : Fireballs & Fire
 
 The dormant protecter of the Nether Citadel. You can reawaken it by using a Molten Fragment on a Nether Altar located at the center of the citadel. Once its reawaken it will begin to attack using a volley of fire, magma, and projectiles. Any attempts to use fire restiance will make it clear the effect.
@@ -57,7 +57,7 @@ Once it reaches haft health it will gain a shield protecting it from all project
 The Rekindled Protector will either shoot a large group of fireballs, or a huge chunk of magma at the player.
 
 **Firewall:**
-The Rekindled Protector summons a small circle of fire blocks around it if the player is close enough/
+The Rekindled Protector summons a small circle of fire blocks around it if the player is close enough.
 
 **Eruption:**
 Fires several large chunks of magma around it.
