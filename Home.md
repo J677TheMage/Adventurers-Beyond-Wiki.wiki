@@ -20,7 +20,7 @@ Changes and additions to the Overworld Dimension
 
 ***
 ## [**The Nether**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-Nether)
-Changes and additions to the Nether Dimension
+Changes and additions to The Nether Dimension
 
 ### [Biomes](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-Nether#biomes)
 
@@ -30,7 +30,7 @@ Changes and additions to the Nether Dimension
 
 ***
 ## [**The End**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End)
-Changes and additions to the Nether Dimension
+Changes and additions to The End Dimension
 
 ### [Biomes](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End#biomes)
 
