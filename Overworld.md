@@ -42,22 +42,22 @@ Health ♥ : 3
 
 Tuna spawn groups of 3 - 5 in warm & lukewarm oceans. Like other fishing killing them will make them drop themselves as a food item.
 
-### Ambler ![Ambler Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2e8b8822-eb50-4310-9393-8aec34c7ed79)
+### Ambler ![Ambler Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2e8b8822-eb50-4310-9393-8aec34c7ed79)
 Health ♥ : 20 | Attack 🗡 : 3
 
 Amblers spawn in All Jungle Biomes in groups of 1 - 5. They inflict their targets with poison for 7 seconds.
 
-### Spectre ![Spectre Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/48942094-58fd-42fa-9ae3-58210d18d34d)
+### Spectre ![Spectre Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/48942094-58fd-42fa-9ae3-58210d18d34d)
 Health ♥ : 20 | Attack 🗡 : 3
 
 Spectres spawn in Snowy Plains, Cold & Frozen Oceans, and Cold Mountain Biomes in groups of 1 - 3. They inflict their targets with frostbite for 10 seconds.
 
-### Wood Wanderer ![Wood Wanderer Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6703f7ba-3b13-4a56-8288-4d899f57b12e)
+### Wood Wanderer ![Wood Wanderer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6703f7ba-3b13-4a56-8288-4d899f57b12e)
 Health ♥ : 30 | Attack 🗡 : 3
 
 Wood Wanderers spawn in Dark Forests & Old Growth Taigas in groups of 1 - 2. Despite their looks they are very fast and will chase down any nearby players.
 
-### Drowned Vanguard ![Drowned Vanguard](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d59d7af8-d618-4046-8ee3-bc413aef844e)
+### Drowned Vanguard ![Drowned Vanguard #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d59d7af8-d618-4046-8ee3-bc413aef844e)
 Health ♥ : 30 | Attack 🗡 : 3
 
 Found in the Sunken Shrine, these are the servents of an ancient conjurer. When they spawn via spawners or being summoned, they may have chainmail armor or even rarely a rusty anchor. Killing Vanguards will make them drop prismatic flesh which can be eaten to get slight water breathing.
@@ -65,7 +65,7 @@ Found in the Sunken Shrine, these are the servents of an ancient conjurer. When 
 **Anchors**
 Anchors are a weapon that are slow but deal knockback to the target. They also can be used to mine aquatic blocks like prismarine or coral.
 
-## Boss: Drowned Conjurer ![Conjurer Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6e22fda2-dbb2-4623-9ec0-49df6136b97d)
+## Boss: Drowned Conjurer ![Conjurer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6e22fda2-dbb2-4623-9ec0-49df6136b97d)
 Health ♥ : 400 | Attack 🗡 : 3.5 But mainly utlizes a trident that does 🗡 : 8
 
 An ancient conjurer that resides in a shrine at the bottom of the ocean. At first it may seem like an easy task taking it down, but be warned! When it gets desperate it will unleash a volley of attacks on you.
