@@ -65,7 +65,7 @@ Found in the Sunken Shrine, these are the servents of an ancient conjurer. When 
 **Anchors**
 Anchors are a weapon that are slow but deal knockback to the target. They also can be used to mine aquatic blocks like prismarine or coral.
 
-## Boss: Drowned Conjurer ![Conjurer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6e22fda2-dbb2-4623-9ec0-49df6136b97d)
+## Boss: Drowned Conjurer ![Conjurer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/7533d9be-dcea-4181-af85-7ab903b0e45f)
 Health ♥ : 400 | Attack 🗡 : 3.5 But mainly utlizes a trident that does 🗡 : 8
 
 An ancient conjurer that resides in a shrine at the bottom of the ocean. At first it may seem like an easy task taking it down, but be warned! When it gets desperate it will unleash a volley of attacks on you.
