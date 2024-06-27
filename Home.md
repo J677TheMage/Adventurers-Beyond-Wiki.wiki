@@ -3,9 +3,11 @@
 This is documention on the entirety of the Adventurer's Beyond Mod. So if you find yourself lost or confused make sure to look around for any awnsers you may have!
 
 ## [**Basics**](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Basics)
-***
+
 ### [Getting Started](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Basics#getting-started)
 A quick overview of the mod.
+
+***
 
 ## [**The Overworld**](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld)
 Changes and additions to the Overworld Dimension
