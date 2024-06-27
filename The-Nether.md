@@ -61,3 +61,5 @@ The Rekindled Protector summons a small circle of fire blocks around it if the p
 
 **Eruption:**
 Fires several large chunks of magma around it.
+
+When defeated the Rekindled Protector may drop Netherite Scrap, Molten Fragments and/or Nether Bricks. They will also always drop Magma Tears, a vital ingrediant in making Moltarium Ingots.
