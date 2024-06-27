@@ -17,7 +17,7 @@ New Biomes & slight changes to existing ones.
 ### [Blocks & Items](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#blocks--items)
 Building Blocks & Casters
 
-### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#mobs)
+### [Mobs](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#mobs)
 A new level of danger.
 
 ***
