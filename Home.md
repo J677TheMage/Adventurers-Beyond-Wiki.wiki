@@ -8,20 +8,24 @@ This is documention on the entirety of the Adventurer's Beyond Mod. So if you fi
 A quick overview of the mod.
 
 ## [**The Overworld**](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld)
-
 Changes and additions to the Overworld Dimension
 
 ### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#biomes)
-New Biomes & slight changes to existing ones.
 
 ### [Blocks & Items](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#blocks--items)
-Building Blocks & Casters
 
 ### [Mobs](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#mobs)
-A new level of danger.
 
 ***
-## **The Nether**
+## [**The Nether**](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-Nether)
+Changes and additions to the Nether Dimension
+
+### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-Nether#biomes)
+
+### [Blocks & Items](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-Nether#blocks--items)
+
+### [Mobs](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-Nether#mobs)
+
 ***
 ## **The End**
 ***
