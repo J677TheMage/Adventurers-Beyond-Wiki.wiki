@@ -32,12 +32,12 @@ Dropped by Inflameds, Molten Fragments can be used to awaken a once dormant prot
 
 # Mobs
 
-### Piglin Explorer![Piglin Explorer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/0c643684-d99a-4eb8-aed6-26102474f5d2)
+### Piglin Explorer![Piglin Explorer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/317d8997-0407-4e04-b81b-24909a9a4bd3)
 Health ♥ : 20 | Attack 🗡 : 2
 
 Found in Nether Mines, these are the remenants of the Piglins that mined all of the Nether's orginal Netherite. They wield golden pickaxes and will attack on sight. Killing one may make it drop the golden treasure it has in its pack.
 
-### Crimson Warrior![Crimson Warrior Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/02cdb823-38c2-483c-80fa-15d80c2035ce)
+### Crimson Warrior![Crimson Warrior Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/94034610-daea-499d-87dd-c4936480776e)
 Health ♥ : 50 | Attack 🗡 : 7
 
 The guardians of a huge bastion fortress known as the Nether Citadel. They stay at their posts unless they spot a intruder; If their target dies or gets out of range, they will try to return to the place they where stationed.
