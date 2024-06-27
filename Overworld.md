@@ -14,9 +14,13 @@ Mushroom Caverns can span from near the top of the world to almost the bottom of
 Slight varations I made to existing biomes here and there.
 
 .Most Forest biomes will have new types of flowers growing in them.
+
 .Flower Forests now have Magnolia Trees
+
 .Swamps now have Willow Trees
+
 .Mushroom Islands have giant Blue and Green mushrooms
+
 .Savannas will have small patches of harded mud
 
 # Blocks & Items
