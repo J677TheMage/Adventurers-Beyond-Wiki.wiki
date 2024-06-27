@@ -21,13 +21,13 @@ Slight varations I made to existing biomes here and there.
 
 # Blocks & Items
 
-### Amber
+## Amber
 These translucent blocks can provide a dim light source to their surronding area. Mining Amber Blocks that have fossils in them will give you its item form. You can then use it to craft dungeon torches & lanterns which will also give a dim light off. If you want the Amber Blocks themselves you will have to mine them with silk touch in order for them to drop.
 
-### Topaz & Casters
+## Topaz & Casters
 This beautiful orange gem can be obtained in ore form found near and in Deepslate layer, you can then use these to craft new spell casting weapons known as casters. Casters can shoot a spell that deals a slight amount of damage; However you can use several enchantments to increase the damage, make it shoot fire inflicting spells or even have them cast a healing spell on you.
 
-### Amethyst, Ruby & Beryl
+## Amethyst, Ruby & Beryl
 Ruby & Beryl just like Amethyst can be found in Geodes, All these crystals can be crafted into polished & brick variants for more decoration.
   
 # Mobs
