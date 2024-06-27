@@ -14,6 +14,12 @@ Changes and additions to the Overworld Dimension
 ### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#biomes)
 New Biomes & slight changes to existing ones.
 
+### [Blocks & Items](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#blocks--items)
+Building Blocks & Casters
+
+### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/Overworld#mobs)
+A new level of danger.
+
 ***
 ## **The Nether**
 ***
