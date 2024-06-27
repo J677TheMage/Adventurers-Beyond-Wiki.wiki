@@ -15,13 +15,13 @@ Slight varations I made to existing biomes here and there.
 
 .Most Forest biomes will have new types of flowers growing in them.
 
-.Flower Forests now have Magnolia Trees
+.Flower Forests now have Magnolia Trees.
 
-.Swamps now have Willow Trees
+.Swamps now have Willow Trees.
 
-.Mushroom Islands have giant Blue and Green mushrooms
+.Mushroom Islands have giant Blue and Green mushrooms.
 
-.Savannas will have small patches of harded mud
+.Savannas will have small patches of harded mud.
 
 # Blocks & Items
 
