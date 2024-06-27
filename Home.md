@@ -29,10 +29,14 @@ Changes and additions to the Nether Dimension
 ### [Mobs](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-Nether#mobs)
 
 ***
-## **The End**
+## [**The End**](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-End)
+Changes and additions to the Nether Dimension
+
+### [Biomes](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-End#biomes)
+
+### [Blocks & Items](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-End#blocks--items)
+
+### [Mobs](https://github.com/JK6007/Adventurers-Beyond-Wiki/wiki/The-End#mobs)
 ***
 ## **Mythica, The Shattered Dimension**
-***
-### **Mechanics**
-***
 
