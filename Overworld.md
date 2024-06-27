@@ -1,11 +1,11 @@
 # Biomes
 For now the Overworld doesn't have many new biomes, but has a few changes to existing ones. In the future I plan on updating it to have alot of content for old and to add new biomes.
-![2024-06-18_20 02 38](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2d171602-bf49-4f23-a4cc-f27d67854f4a)
+![Amber Depths #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2d171602-bf49-4f23-a4cc-f27d67854f4a)
 ## Amber Depths
 
 Amber Depths spawn near the bottom of the world, but can also be rarely found higher up. Inside the caves you will find many pillars made of Amber, Slumber Vines drooping down from the ceiling, and a floor covered with Embedded Moss & ferns.
 
-![2024-06-26_11 28 51](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/73b17537-86ea-4942-95da-3628a5116a85)
+![Mushroom Caverns #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/73b17537-86ea-4942-95da-3628a5116a85)
 ## Mushroom Caverns
 
 Mushroom Caverns can span from near the top of the world to almost the bottom of deepslate. Inside you will find huge glowing mushrooms & a floor of mycelium. Mobs do not spawn here often due to the light of the mushrooms; making this a nice place for some early mining. Just make sure to watch out for the stray creeper here and there!
@@ -31,7 +31,45 @@ This beautiful orange gem can be obtained in ore form found near and in Deepslat
 Ruby & Beryl just like Amethyst can be found in Geodes, All these crystals can be crafted into polished & brick variants for more decoration.
   
 # Mobs
+A list of mobs you will now encounter while exploring the overworld!
 
+### Tuna![Tuna Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2d8988b3-619c-489d-b134-55c77a4f1533)
+Health ♥ : 3
 
+Tuna spawn groups of 3 - 5 in warm & lukewarm oceans. Like other fishing killing them will make them drop themselves as a food item.
 
+### Ambler ![Ambler Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2e8b8822-eb50-4310-9393-8aec34c7ed79)
+Health ♥ : 20 | Attack 🗡 : 3
 
+Amblers spawn in All Jungle Biomes in groups of 1 - 5. They inflict their targets with poison for 7 seconds.
+
+### Spectre ![Spectre Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/48942094-58fd-42fa-9ae3-58210d18d34d)
+Health ♥ : 20 | Attack 🗡 : 3
+
+Spectres spawn in Snowy Plains, Cold & Frozen Oceans, and Cold Mountain Biomes in groups of 1 - 3. They inflict their targets with frostbite for 10 seconds.
+
+### Wood Wanderer ![Wood Wanderer Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6703f7ba-3b13-4a56-8288-4d899f57b12e)
+Health ♥ : 30 | Attack 🗡 : 3
+
+Wood Wanderers spawn in Dark Forests & Old Growth Taigas in groups of 1 - 2. Despite their looks they are very fast and will chase down any nearby players.
+
+### Drowned Vanguard ![Drowned Vanguard](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d59d7af8-d618-4046-8ee3-bc413aef844e)
+Health ♥ : 30 | Attack 🗡 : 3
+
+Found in the Sunken Shrine, these are the servents of an ancient conjurer. When they spawn via spawners or being summoned, they may have chainmail armor or even rarely a rusty anchor. Killing Vanguards will make them drop prismatic flesh which can be eaten to get slight water breathing.
+
+**Anchors**
+Anchors are a weapon that are slow but deal knockback to the target. They also can be used to mine aquatic blocks like prismarine or coral.
+
+## Boss: Drowned Conjurer ![Conjurer Icon](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6e22fda2-dbb2-4623-9ec0-49df6136b97d)
+Health ♥ : 400 | Attack 🗡 : 3.5 But mainly utlizes a trident that does 🗡 : 8
+
+An ancient conjurer that resides in a shrine at the bottom of the ocean. At first it may seem like an easy task taking it down, but be warned! When it gets desperate it will unleash a volley of attacks on you.
+
+**Chaos Rain:**
+The Conjurer summons several lightning tridents that fall from the air, and then riptides away or towards the player. When the tridents hit the ground they spawn a lighting bolt.
+
+**Servant Summon:**
+The Conjurer summons around 5 Drowned Vanguards to attack the player.
+
+When defeated the Conjurer may drop Aquatic Debris and/or Twisted Bones. Using Aquatic Debris you can make either a non-rusty Anchor or remake the Conjurer's Trident. With this trident not only will it have more durability then a normal one but any target hit by one will be inflicted with Conducting. Conducting makes the target slow down, and if they have iron/chainmail armor take repeated damage.
