@@ -98,7 +98,7 @@ You can barter with them using Sapphires or Bismuth, but its recommended to not 
 
 ### Devourer![Devourer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8b8978d3-3944-42d8-92e6-cf5c9ff93d8b)
 Health ♥ : 30 | Attack 🗡 : 4
-Devourers are ravenous creatures that roam the forests in groups of 1 - 2. They are always hungry and will take a bite out of most passive mobs and even you! When defeated the drop Scales & Devil Legs. Devil Legs can be cooked and eaten while scales can be used to brew a Potion of the Bygone, which gives strength at the cost of blindess. If you manage to find a Devourer Egg in archeology, you can hatch it to get a baby Devourer. By feeding it meat you will be able to tame it as a pet and have it protect you.
+Devourers are ravenous creatures that roam the forests in groups of 1 - 2. They are always hungry and will take a bite out of most passive mobs and even you! When defeated they drop Scales & Devil Legs. Devil Legs can be cooked and eaten while scales can be used to brew a Potion of the Bygone, which gives strength at the cost of blindness. If you manage to find a Devourer Egg in archeology, you can hatch it to get a baby Devourer. By feeding it meat you will be able to tame it as a pet and have it protect you.
 
 ### Departed ![Departed Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9e3b7f50-8c7b-4fce-ae45-f8c96f30fef3)
 Health ♥ : 30 | Attack 🗡 : 4
