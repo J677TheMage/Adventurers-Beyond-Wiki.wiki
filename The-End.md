@@ -42,7 +42,7 @@ Found in and near the bottom of End islands, Voidarium is helpful for those who 
 Found by doing archeology in several structures across The End, you can use these items to craft special gear. By using Shadowed Clusters & Obsidian Fragments you can craft an Obsidian Claymore. By using Devoid Minerals & Shadowed Clusters you can craft Void Touched Blades. And lastly by using Jadite and Obsidian Fragments you can craft a Obsidan Dagger. Most of these recipes also require a ruined hilt, which can be also found by doing archeology.
 
 ## Vile Tonic & Luminescent Brew
-Very old potions found in End archeology, drinking them will give you Void Touched and Glowing respictively. You can use Vile Tonics & Glowing Wart ina  brewing stand to make Potions of Assimilation which increases the players max health temporary. Luminescent Brew can also be made by brewing Luminescent Goop into Thick Potions.
+Very old potions found in End archeology, drinking them will give you Void Touched and Glowing respectively. You can use Vile Tonics & Glowing Wart in a brewing stand to make Potions of Assimilation which increases the players max health temporary. Luminescent Brew can also be made by brewing Luminescent Goop into Thick Potions.
 
 # Mobs
 
