@@ -11,7 +11,7 @@ Amber Depths spawn near the bottom of the world, but can also be rarely found hi
 Mushroom Caverns can span from near the top of the world to almost the bottom of deepslate. Inside you will find huge glowing mushrooms & a floor of mycelium. Mobs do not spawn here often due to the light of the mushrooms; making this a nice place for some early mining. Just make sure to watch out for the stray creeper here and there!
 
 ## Changes to existing biomes:
-Slight varations I made to existing biomes here and there.
+Slight varations I made to existing biomes.
 
 1. Most Forest biomes will have new types of flowers growing in them.
 
