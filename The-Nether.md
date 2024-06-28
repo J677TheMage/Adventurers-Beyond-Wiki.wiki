@@ -13,7 +13,7 @@ Large wart forests often trap large amounts of heat creating a biome that tends 
 ![Nether Hollows #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4bfa93f7-317b-41f7-a8ab-7cdaec575997)
 ## Nether Hollows
 
-Sulfuric areas that are for the most part completely barren; This is due too the toxic nature of the biome preventing anything from being able to live or grow in the area. Though judging from the giant fossils that wasn't always the case.
+Sulfuric areas that are for the most part, completely barren; This is due too the toxic nature of the biome preventing anything from being able to live or grow in the area. Though judging from the giant fossils that wasn't always the case.
 
 # Blocks & Items
 
