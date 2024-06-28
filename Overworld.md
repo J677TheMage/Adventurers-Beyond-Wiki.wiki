@@ -40,12 +40,12 @@ A list of mobs you will now encounter while exploring the overworld!
 ### Tuna![Tuna Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2d8988b3-619c-489d-b134-55c77a4f1533)
 Health ♥ : 3
 
-Tuna spawn groups of 3 - 5 in warm & lukewarm oceans. Like other fishing killing them will make them drop themselves as a food item.
+Tuna spawn groups of 3 - 5 in warm & lukewarm oceans. Like other fish, killing them will make them drop themselves as a food item.
 
 ### Ambler ![Ambler Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2e8b8822-eb50-4310-9393-8aec34c7ed79)
 Health ♥ : 20 | Attack 🗡 : 3
 
-Amblers spawn in All Jungle Biomes in groups of 1 - 5. They inflict their targets with poison for 7 seconds.
+Amblers spawn in all Jungle Biomes in groups of 1 - 5. They inflict their targets with poison for 7 seconds.
 
 ### Spectre ![Spectre Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/48942094-58fd-42fa-9ae3-58210d18d34d)
 Health ♥ : 20 | Attack 🗡 : 3
