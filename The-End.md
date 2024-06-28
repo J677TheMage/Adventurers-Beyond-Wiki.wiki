@@ -9,7 +9,7 @@ Areas of the End that have strange, twisted trees and patches of pale grass. The
 ![Chorus Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2a6e4f60-7b2e-4dc3-ba48-616a2a17b607)
 ## Chorus Forest
 
-Despite its name, due to the End's nature its not much of a forest. The ground is heavily covered in Vacant Elora and the forest composes of mostly Chorus Trees with a few Chorus Plants here and there. 
+Despite its name, due to the End's nature its not much of a forest. The ground is heavily covered in Vacant Elora and the forest consists of mostly Chorus Trees with a few Chorus Plants here and there. 
 
 ![Gloomy Barrens #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/3e1d82b6-01fb-4cf3-ab05-d6d65d85150e)
 ## Gloomy Barrens
