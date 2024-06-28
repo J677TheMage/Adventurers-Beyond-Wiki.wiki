@@ -158,7 +158,7 @@ Metallic constructs tasked with protecting the Enchanted Fortress. If their targ
 ## Boss: Runestone Golem![Runestone Golem Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9b2a57fb-3554-405b-bdcb-cd6f7e9e7a4e)
 Health ♥ : 500 | Attack 🗡 : 5
 
-Runestone Golems were created to protect Mythica, however cause of the Shattering they have gone berserk and will attack any intruders. They have four Runestone Pillars that protect them from taking damage, so if you want to defeat one you must take them out first.
+Runestone Golems were created to protect Mythica, however because of the Shattering they have gone berserk and will attack any intruders. They have four Runestone Pillars that protect them from taking damage, so if you want to defeat one you must take them out first.
 
 **Rock Throw**: The Runestone Golem takes a rock out of the ground and throws it at the player. Upon being hit it will inflict poison. If it misses it will spawn a ring of particles that inflict anyone who walks in it with slowness.
 
