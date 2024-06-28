@@ -38,5 +38,12 @@ Changes and additions to The End Dimension
 
 ### [Mobs](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End#mobs)
 ***
-## **Mythica, The Shattered Dimension**
+## [**Mythica**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Mythica)
+Explore a an ancient dimension thats been shattered into several floating islands!
+
+### [Biomes](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Mythica#biomes)
+
+### [Blocks & Items](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Mythica#blocks--items)
+
+### [Mobs](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Mythica#mobs)
 
