@@ -77,4 +77,4 @@ The Conjurer summons several lightning tridents that fall from the air, and then
 **Servant Summon:**
 The Conjurer summons around 5 Drowned Vanguards to attack the player.
 
-When defeated the Conjurer may drop Aquatic Debris and/or Twisted Bones. Using Aquatic Debris you can make either a non-rusty Anchor or remake the Conjurer's Trident. With this trident not only will it have more durability then a normal one but any target hit by one will be inflicted with Conducting. Conducting makes the target slow down, and if they have iron/chainmail armor take repeated damage.
+When defeated the Conjurer may drop Aquatic Debris and/or Twisted Bones. Using Aquatic Debris you can make either a non-rusty Anchor or remake the Conjurer's Trident. With this trident not only will it have more durability then a normal one but any target hit by one will be inflicted with Conducting. Conducting makes the target slow down, and if they have iron/chainmail armor they will take repeated damage.
