@@ -30,7 +30,7 @@ Found everywhere in the Gloomy Barrens, Gloomy Silt can be used to either plant 
 Found in large clusters in the Gloomy Barrens, Barrenrock is a way to craft stone tools and other needed stone resources via only The End. You can also craft Barrenrock into polished & brick variants.
 
 ## Erraticum
-A strange glowing fluid that can be found within pools in the Gloomy Barrens. It won't deal damage too anything that goes into it, but like lava cannot be boated on. You can use Erraticum & other fluids for making block generations like how you would use water and lava for a cobble generator.
+A strange glowing fluid that can be found within pools in the Gloomy Barrens. It won't deal damage to anything that goes into it, but like lava cannot be boated on. You can use Erraticum & other fluids for making block generations like how you would use water and lava for a cobble generator.
 
 ## Vilenite
 Found in giant obsidian geodes, Vilenite is a strange metallic resources that has a odd yet familar look. You can craft it into cut, dark & light variants.
