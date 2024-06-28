@@ -58,8 +58,8 @@ Dropped from the departed when killing them. Cobalt can only be fashioned into w
 The ultimate material, found deep within the ground. Mythril can be used to upgrade netherite into an even more powerful tier. 
 
 ## Mythican Archeology
-Many unique objects can be found via archeology. One of the most powerful ones is Charmed Fragments; using these you can make two types of shortswords the first being the Ceremonial Shortsword. When you defeat something you will get a small speed boost. If your chain kills you can get up to speed three.
-The second shortsword is the Silver Shortsword. If your target is an undead mob whenever you hit it, you will heal some and your target will be inflicted with slowness. Most of the other things you find in archeology will be decorative, but however, one very interesting item you will find is the Devourer Egg (Covered in the Deverour section in Mobs).
+Many unique objects can be found via archeology. One of the most powerful ones is Charmed Fragments; using these you can make two types of shortswords. The first being the Ceremonial Shortsword. When you defeat something you will get a small speed boost. If your chain kills you can get up to speed three.
+The second shortsword is the Silver Shortsword. If your target is an undead mob whenever you hit it, you will heal some and your target will be inflicted with slowness. Most of the other things you find in archeology will be decorative, but however, one very interesting item you will find is the Devourer Egg (Covered in the Devourer section in Mobs).
 
 # Mobs
 
@@ -93,8 +93,8 @@ Found hiding in the Enchanted Glaciers, Frosted Wisps will drop Ice Cream upon d
 
 ### Slabling![Slabling Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/f7861039-b0fb-4cb1-a23c-6882b0a09c8e)
 Health ♥ : 17 | Attack 🗡 : 2
-Ancient Constructs that used to help the Mythicans. However with the Mythicans all destoryed, they where forced to to hide due to the shattering.
-You can barter with them using Sapphires or Bismuth, but its recommened to not punch them alot. If your reputation is 0 they will see you as a enemy and attack you.
+Ancient constructs that were used to help the Mythicans. However, with the Mythicans all destroyed, they where forced to to hide due to the shattering.
+You can barter with them using Sapphires or Bismuth, but its recommended to not punch them a lot. If your reputation is 0 they will see you as an enemy and attack you.
 
 ### Devourer![Devourer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8b8978d3-3944-42d8-92e6-cf5c9ff93d8b)
 Health ♥ : 30 | Attack 🗡 : 4
