@@ -1,8 +1,8 @@
 # Overview
 Mythica was once a grand dimension with huge peaks and glistering oceans, however, a long time ago a strange occurrence happened that caused the entire dimension to shatter into floating islands. Since then strange undead known as the Departed have been roaming the dimension.
 
-## The Portal
-To enter Mythica you must have two things. One a few Ancient Eyes, crafted from mossy cobblestone, iron nuggets and an ender eye. And two a Mythican Key obtained from End Cities. Once you have the key follow the Ancient Eyes to the Gateway and light the portal.
+## The Gateway
+To find the gateway, you must have Ancient Eyes. You can craft these by using 4 mossy cobblestone, 4 iron nuggets, and a single Ender Eye. Once you find the gateway you will need to light it. The key to it can be found rarely in End Cities. Once you have your key, activate the portal to enter Mythica...
 
 # Biomes
 Mythica's biomes each have a different landscape or theme, so enjoy exploring a diverse dimension filled with a lot of mysteries.
