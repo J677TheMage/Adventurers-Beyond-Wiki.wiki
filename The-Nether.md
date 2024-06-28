@@ -8,7 +8,7 @@ These are huge areas of Nether Wastes that have a extremely heavy layer of ash c
 ![Phoenix Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8ee1ce9d-ffbc-4401-b3e8-434854c5b965)
 ## Phoenix Forest
 
-Large wart forests often trap large amounts of heat creating a biome that tends to attract strange flora. Magma Cubes can be found all over the biome along with your standerd striders & zombified piglins.
+Large wart forests often trap large amounts of heat creating a biome that tends to attract strange flora. Magma Cubes can be found all over the biome along with your standard striders & zombified piglins.
 
 ![Nether Hollows #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4bfa93f7-317b-41f7-a8ab-7cdaec575997)
 ## Nether Hollows
