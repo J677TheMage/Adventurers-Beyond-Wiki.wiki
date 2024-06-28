@@ -3,7 +3,7 @@
 ![Ashed Wastes #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/ce82f417-7f6f-4509-ba3c-bcd17fd9d988)
 ## Ashed Wastes
 
-These are huge areas of Nether Wastes that have a extremely heavy layer of ash covering the ground. Most of the netherack here has been turned a pale grayish-blue due to the huge amounts of volcanic ash.
+These are huge areas of Nether Wastes that have a extremely heavy layer of ash covering the ground. Most of the netherrack here has been turned a pale grayish-blue due to the huge amounts of volcanic ash.
 
 ![Phoenix Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8ee1ce9d-ffbc-4401-b3e8-434854c5b965)
 ## Phoenix Forest
