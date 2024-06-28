@@ -25,7 +25,7 @@ A once great, enchanted ocean, was frozen into huge glaciers due to the Shatteri
 ![Chroma Cliffs #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4b570972-5f3c-4729-9ce3-f07b89b1b6ac)
 ## Chroma Cliffs
 
-Huge expansive cliffs that is home to a lush jungle of flora. As its name suggests the many plants, trees, & even rocks that reside here have a bright range of colors.
+Huge expansive cliffs that is home to a lush jungle of flora. As its name suggests; the many plants, trees, & even rocks that reside here have a bright range of colors.
 
 ![Dawnbreak Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/428bb054-d454-4bc2-9691-21cfa2f35690)
 ## Dawnbreak Forest
