@@ -50,7 +50,7 @@ A blaze like creature that spawns in the Nether Citadel. They used there clubbed
 ## Boss: Rekindled Protector![Rekindled Protector Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/a6e2b96a-70cd-49ae-81ee-86ebe5fec076)
 Health ♥ : 500 | Attack 🗡 : Fireballs & Fire
 
-The dormant protecter of the Nether Citadel. You can reawaken it by using a Molten Fragment on a Nether Altar located at the center of the citadel. Once its reawaken it will begin to attack using a volley of fire, magma, and projectiles. Any attempts to use fire restiance will make it clear the effect.
+The dormant protecter of the Nether Citadel. You can reawaken it by using a Molten Fragment on a Nether Altar located at the center of the citadel. Once its rewoken it will begin to attack using a volley of fire, magma, and projectiles. Any attempts to use fire resistance will make it clear the effect.
 Once it reaches haft health it will gain a shield protecting it from all projectiles.
 
 **Fire Throw:**
