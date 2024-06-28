@@ -62,7 +62,7 @@ Health ♥ : 25 | Attack 🗡 : 2
 These strange constructs are found guarding Sub-terrianian End Cities, Eternal Cities and Celestial Sancturies in large groups. They are seemingly made of crying obsidian and enchanted with strange runes. Despite what they are made of, if you pick them off one by one you will easily defeat them.
 
 ## Boss: Celestial Guardian![Celestial Guardian Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2c3bde73-8909-412f-875b-08083f7305e5)
-Health ♥ : 500 | Attack 🗡 : 4 & Shulker Bullets
+Health ♥ : 500 | Attack 🗡 : 4
 
 Found atop of Celestial Sancturies, the Celestial Guardian is a heavily modified Ethereal, with its armor being bulked up with End Stone & gilded with Jadite. Its strength is several times that of a normal Ethereal possibly due to the replacement of crying obsidian to pure obsidian.
 
