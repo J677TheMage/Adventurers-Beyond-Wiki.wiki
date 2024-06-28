@@ -2,15 +2,15 @@
 Mythica was once a grand dimension with huge peaks and glistering oceans, however a long time ago a strange occurance happened that caused the entire dimension to shatter into floating islands. Since then strange undead known as the Departed have been roaming the dimension.
 
 ## The Portal
-To enter Mythica you must have two things. One a few ancient eyes, crafted from mossy cobblestone, iron nuggets and a ender eye. And two a Mythican Key obtained from 
+To enter Mythica you must have two things. One a few Ancient Eyes, crafted from mossy cobblestone, iron nuggets and a ender eye. And two a Mythican Key obtained from End Cities. Once you have the key follow the Ancient Eyes to the Gateway and light the portal.
 
 # Biomes
-Mythica's biomes each have a diffrent landscape or theme, so enjoy exploring a diverse dimension filled with alot of mysteries.
+Mythica's biomes each have a different landscape or theme, so enjoy exploring a diverse dimension filled with a lot of mysteries.
 
 ![Great Plains #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9d19d628-7304-4f0a-9782-d24ef97eabe5)
 ## Great Plains
 
-These titanic plains where once home to many cities, villages, & temples. However when the dimension was shattered, the Departed tore down almost every single one. All that remains is a few ruined villages & several strange pillars.
+These titanic plains were once home to many cities, villages, & temples. However when the dimension was shattered, the Departed tore down almost every single one. All that remains is a few ruined villages & several strange pillars.
 
 ![Mythic Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d868d168-e7a2-423a-9db5-e46a2bc43891)
 ## Mythic Forest
