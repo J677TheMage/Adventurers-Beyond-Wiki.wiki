@@ -25,7 +25,7 @@ Mining this spectral variant will have a chance to drop Spectral Sulfur. You can
 Strange flora that live in the Phoenix Forest, when walking onto these flowers they will set you on fire for a few seconds. You can of craft them into orange dye or use them for a suspicous stew recipe that gives you slight fire restistance.
 
 ## Glowing Warts
-Found in the Soul Sand Valley, Glowing Warts can be used for several things. You can use them like normal nether wart to brew akward potions, or use them  to turn vile tonics into Potions of Assimilation. Otherwise they also serve as a way to make Spectral Arrows.
+Found in the Soul Sand Valley, Glowing Warts can be used for several things. You can use them like normal nether wart to brew awkward potions, or use them  to turn vile tonics into Potions of Assimilation. Otherwise they also serve as a way to make Spectral Arrows.
 
 ## Molten Fragments
 Dropped by Inflameds, Molten Fragments can be used to awaken a once dormant protector; Otherwise they can be used to craft Moltarium, a tier above netherite. Not only cannot be burned in lava, but grants the wearer of a full set permanant fire resistance.
