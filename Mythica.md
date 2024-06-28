@@ -55,11 +55,11 @@ Found within the ice spikes of the enchanted glaciers, Enchanted Shards are used
 Dropped from the departed when killing them. Cobalt can only be fashioned into weapons and is slightly weaker than diamonds.
 
 ## Mythril
-The ultimate material, found deep within the ground. Mythril can be used to upgrade netherite into an even more powerful teir. 
+The ultimate material, found deep within the ground. Mythril can be used to upgrade netherite into an even more powerful tier. 
 
 ## Mythican Archeology
-Many unuqie objects can be found via archeology. One of the most powerful ones is Charmed Fragments; using these you can make two types of shortswords the first being the Cermonial Shortsword. When you defeat something you will get a small speed boost. If you chain kills you can get up too speed three.
-The second shortsword is the Silver Shortsword. If your target is a undead mob whenever you hit it, you will heal some and your target will be inflicted with slowness. Most of the other things you find in archeology will be decorative, but however one very intresting item you will find is the Devourer Egg (Covered in the Deverour section in Mobs).
+Many unique objects can be found via archeology. One of the most powerful ones is Charmed Fragments; using these you can make two types of shortswords the first being the Ceremonial Shortsword. When you defeat something you will get a small speed boost. If your chain kills you can get up to speed three.
+The second shortsword is the Silver Shortsword. If your target is an undead mob whenever you hit it, you will heal some and your target will be inflicted with slowness. Most of the other things you find in archeology will be decorative, but however, one very interesting item you will find is the Devourer Egg (Covered in the Deverour section in Mobs).
 
 # Mobs
 
