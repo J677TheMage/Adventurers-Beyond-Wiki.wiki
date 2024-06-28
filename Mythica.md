@@ -20,7 +20,7 @@ The calm forest provides a home to many peaceful creatures. Sadly though the ove
 ![Enchanted Glaciers #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/c10dc619-098c-41b0-883a-9b91d66997ef)
 ## Enchanted Glaciers
 
-A once great, enchanted ocean, frozen into huge glaciers due to the Shattering. Very few creatures live here, most of them not hestitating to try to push any intruders into the great void below.
+A once great, enchanted ocean, frozen into huge glaciers due to the Shattering. Very few creatures live here, most of them not hesitating to try to push any intruders into the great void below.
 
 ![Chroma Cliffs #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4b570972-5f3c-4729-9ce3-f07b89b1b6ac)
 ## Chroma Cliffs
@@ -35,7 +35,7 @@ A beautiful forest that once held great secrets. But when Mythica was shattered 
 ![Umbral Peaks #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8a155c5b-1bfa-4925-9e1a-ea1f7cc1033d)
 ## Umbral Peaks
 
-When Mythica was shattered, the Umbral Peaks endured the most destruction. The once raditing Sunstone that covered the biome was twisted by the dark nature of the Shattering, turning into Umbralith. Despite all this the peaks remain almost untouched.
+When Mythica was shattered, the Umbral Peaks endured the most destruction. The once golden Sunstone that covered the biome was twisted by the dark nature of the Shattering, turning into Umbralith. Despite all this, the peaks remain almost untouched.
 
 # Blocks & Items
 
@@ -43,16 +43,16 @@ When Mythica was shattered, the Umbral Peaks endured the most destruction. The o
 You can get these berries by breaking the leaves of the Mythic Timber. Mythic Berries will only drop from the ones that have purple fruits on them.
 
 ## Tangerine
-Found when breaking sunrise leaves. You can also surronded Tangerines with eight gold ingots to craft a Golden Tangerine, Mythica's version of the golden apple.
+Found when breaking sunrise leaves. You can also surround Tangerines with eight gold ingots to craft a Golden Tangerine, Mythica's version of the golden apple.
 
 ## Shattered Silver
-Silver that has been slight twisted due to the Shattering. You can use silver for crafting decoration blocks, trimming armor, or even for weapons and new materials.
+Silver that has been slightly twisted due to the Shattering. You can use silver for crafting decoration blocks, trimming armor, or even for weapons and new materials.
 
 ## Enchanted Shards
 Found within the ice spikes of the enchanted glaciers, Enchanted Shards are used for crafting armor if you lack the resources to craft any of the vanilla ones. You can also use them to create Frost Bitten Torches and a new material.
 
 ## Cobalt
-Dropped from the departed when killing them. Cobalt can only be fashioned into weapons and is slightly weaker then diamonds.
+Dropped from the departed when killing them. Cobalt can only be fashioned into weapons and is slightly weaker than diamonds.
 
 ## Mythril
 The ultimate material, found deep within the ground. Mythril can be used to upgrade netherite into an even more powerful teir. 
