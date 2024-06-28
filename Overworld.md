@@ -1,5 +1,5 @@
 # Biomes
-For now the Overworld doesn't have many new biomes, but has a few changes to existing ones. In the future I plan on updating it to have alot of content for old and to add new biomes.
+For now the Overworld doesn't have many new biomes, and only has a few changes to existing ones. However future updates will make sure that the Overworld has much more to explore.
 ![Amber Depths #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2d171602-bf49-4f23-a4cc-f27d67854f4a)
 ## Amber Depths
 
