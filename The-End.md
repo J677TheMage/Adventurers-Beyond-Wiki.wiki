@@ -59,7 +59,7 @@ Sentries shells are made of obsidian, making them even harder to defeat then a n
 ### Ethereal![Ethereal Placeholder #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/0ee3202e-4a7f-4eef-98f0-fcc44d1dccca)
 Health ♥ : 25 | Attack 🗡 : 2
 
-These strange constructs are found guarding Sub-terrianian End Cities, Eternal Cities and Celestial Sancturies in large groups. They are seemingly made of crying obsidian and enchanted with strange runes. Desite what they are made of, if you pick them off one by one you will easily defeat them.
+These strange constructs are found guarding Sub-terrianian End Cities, Eternal Cities and Celestial Sancturies in large groups. They are seemingly made of crying obsidian and enchanted with strange runes. Despite what they are made of, if you pick them off one by one you will easily defeat them.
 
 ## Boss: Celestial Guardian![Celestial Guardian Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2c3bde73-8909-412f-875b-08083f7305e5)
 Health ♥ : 500 | Attack 🗡 : 4 & Shulker Bullets
