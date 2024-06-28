@@ -54,7 +54,7 @@ Watchlings spawn in End Wilderness & Chorus Forests in groups of 1 - 3. Unlike E
 ### Sentry![Sentry Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/32666da0-9758-49b3-9932-0e190bbf59be)
 Health ♥ : 40 | Attack 🗡 : Shulker Bullets
 
-Sentries shells are made of obsidian, making them even harder to defeat then a normal Shulker. They are found guarding the Eternal City, an End City made of obsidian. When defeated they have a chance of dropping shulker shells and/or obsidian fragments.
+Sentries shells are made of obsidian, making them even harder to defeat than a normal Shulker. They are found guarding the Eternal City, an End City made of obsidian. When defeated they have a chance of dropping shulker shells and/or obsidian fragments.
 
 ### Ethereal![Ethereal Placeholder #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/0ee3202e-4a7f-4eef-98f0-fcc44d1dccca)
 Health ♥ : 25 | Attack 🗡 : 2
