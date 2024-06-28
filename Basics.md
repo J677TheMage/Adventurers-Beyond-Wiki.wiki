@@ -11,4 +11,4 @@ There is no restrictions on where the mod begins but if you would like a bit of 
 # **The Journey**
 
 ### Exploration
-The mod has lore and will in the future have a story progression(which will be optional). Until then the current update has a minor story with the book inside the **Lost Fortress**. Once the story progression is updated there will be more structures introduced to add elements that explain the lore behind the mod.
+The mod has lore and will in the future have a story progression (which will be optional). Until then the current update has a minor story with the book inside the **Lost Fortress**. Once the story progression is updated there will be more structures introduced to add elements that explain the lore behind the mod.
