@@ -36,10 +36,10 @@ A strange glowing fluid that can be found within pools in the Gloomy Barrens. It
 Found in giant obsidian geodes, Vilenite is a strange metallic resources that has a odd yet familar look. You can craft it into cut, dark & light variants.
 
 ## Voidarium
-Found in and near the bottom of End islands, Voidarium is helpful for those who are having a hard time with Netherite. They are slightly stronger then diamonds can by upgrading them with Celestial Plating you can make Eternal Armor. While Eternal gear isn't as good as later in game armors, it has extremely high durability.
+Found in and near the bottom of End islands, Voidarium is helpful for those who are having a hard time with Netherite. They are slightly stronger than diamonds can by upgrading them with Celestial Plating you can make Eternal Armor. While Eternal gear isn't as good as later in game armors, it has extremely high durability.
 
 ## Jadite Pieces, Shadowed Clusters, & Devoid Minerals
-Found by doing archeology in several structures across The End, you can use these items to craft special gear. By using Shadowed Clusters & Obsidian Fragments you can craft an Obsidian Claymore. By using Devoid Minerals & Shadowed Clusters you can craft Void Touched Blades. And lastly by using Jadite and Obsidian Fragments you can craft a Obsidan Dagger. Most of these recipes also require a ruined hilt, which can be also found by doing archeology.
+Found by doing archeology in several structures across The End, you can use these items to craft special gear. By using Shadowed Clusters & Obsidian Fragments you can craft an Obsidian Claymore. By using Devoid Minerals & Shadowed Clusters you can craft Void Touched Blades. Lastly, by using Jadite and Obsidian Fragments you can craft a Obsidian Dagger. Most of these recipes also require a ruined hilt, which can be also found by doing archeology.
 
 ## Vile Tonic & Luminescent Brew
 Very old potions found in End archeology, drinking them will give you Void Touched and Glowing respectively. You can use Vile Tonics & Glowing Wart in a brewing stand to make Potions of Assimilation which increases the players max health temporary. Luminescent Brew can also be made by brewing Luminescent Goop into Thick Potions.
