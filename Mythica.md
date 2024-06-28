@@ -2,7 +2,7 @@
 Mythica was once a grand dimension with huge peaks and glistering oceans, however a long time ago a strange occurance happened that caused the entire dimension to shatter into floating islands. Since then strange undead known as the Departed have been roaming the dimension.
 
 ## The Portal
-To enter Mythica you must have two things. One a few Ancient Eyes, crafted from mossy cobblestone, iron nuggets and a ender eye. And two a Mythican Key obtained from End Cities. Once you have the key follow the Ancient Eyes to the Gateway and light the portal.
+To enter Mythica you must have two things. One a few Ancient Eyes, crafted from mossy cobblestone, iron nuggets and an ender eye. And two a Mythican Key obtained from End Cities. Once you have the key follow the Ancient Eyes to the Gateway and light the portal.
 
 # Biomes
 Mythica's biomes each have a different landscape or theme, so enjoy exploring a diverse dimension filled with a lot of mysteries.
@@ -136,7 +136,7 @@ Night Wolfs that have been strengthen by the corruption of the Umbral Peaks. If 
 
 ### Gale Construct![Gale Construct Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/55909a19-ea18-4aa0-a67b-2e7a6642be90)
 Health ♥ : 100 | Attack 🗡 : 3
-Ancient Constructs tasked with protecting the Enchanted Fortress. If their target is close enough they will slam both fist into the ground causing a shockwave that will knock anything near backwards. Upon defeat them will drop Windswept Scrap and/or Frost-Torn Cloth. Frost-Torn Cloth can be combined with paper to make a Glacier Banner Pattern. Otherwise crafting them together with a Mythril Ingot will result in a Ventumgale Ingot. Ventumgale can be used to upgrade Mythril. When wearing a full set of Ventumgale you can shift in mid air to dash forwards.
+Metallic constructs tasked with protecting the Enchanted Fortress. If their target is close enough they will slam both fists into the ground causing a shockwave that will knock anything near backward. Upon defeat, they will drop Windswept Scrap and/or Frost-Torn Cloth. Frost-torn cloth can be combined with paper to make a Glacier Banner Pattern. Otherwise crafting them together with a Mythril Ingot will result in a Ventumgale Ingot. Ventumgale can be used to upgrade Mythril. When wearing a full set of Ventumgale you can shift in mid-air to dash forwards.
 
 ## Boss: Runestone Golem![Runestone Golem Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9b2a57fb-3554-405b-bdcb-cd6f7e9e7a4e)
 Health ♥ : 500 | Attack 🗡 : 5
