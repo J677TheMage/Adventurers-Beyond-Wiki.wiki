@@ -10,7 +10,7 @@ Mythica's biomes each have a different landscape or theme, so enjoy exploring a 
 ![Great Plains #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9d19d628-7304-4f0a-9782-d24ef97eabe5)
 ## Great Plains
 
-These titanic plains were once home to many cities, villages, & temples. However when the dimension was shattered, the Departed tore down almost every single one. All that remains is a few ruined villages & several strange pillars.
+These titanic plains were once home to many cities, villages, & temples. However, when the dimension was shattered, the Departed tore down almost every single one. All that remains is a few ruined villages & several strange pillars.
 
 ![Mythic Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d868d168-e7a2-423a-9db5-e46a2bc43891)
 ## Mythic Forest
@@ -20,7 +20,7 @@ The calm forest provides a home to many peaceful creatures. Sadly though the ove
 ![Enchanted Glaciers #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/c10dc619-098c-41b0-883a-9b91d66997ef)
 ## Enchanted Glaciers
 
-A once great, enchanted ocean, frozen into huge glaciers due to the Shattering. Very few creatures live here, most of them not hesitating to try to push any intruders into the great void below.
+A once great, enchanted ocean, was frozen into huge glaciers due to the Shattering. Very few creatures live here, most of them not hesitating to try to push any intruders into the great void below.
 
 ![Chroma Cliffs #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4b570972-5f3c-4729-9ce3-f07b89b1b6ac)
 ## Chroma Cliffs
