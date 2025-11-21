@@ -2,10 +2,19 @@
 Mythica was once a grand dimension with huge peaks and glistering oceans, however, a long time ago a strange occurrence happened that caused the entire dimension to shatter into floating islands. Since then, strange undead known as the Departed have been roaming the dimension.
 
 ## The Gateway
-To find the gateway, you must have Ancient Eyes. You can craft these by using 4 mossy cobblestone, 4 iron nuggets, and a single Ender Eye. Once you find the gateway you will need to light it. The key to it can be found rarely in End Cities. Once you have your key, activate the portal to enter Mythica...
+To find the gateway, you must have Ancient Eyes. You can craft these by using 4 mossy cobblestone, 4 iron nuggets, and a single Ender Eye. Once you find the gateway you'll need four powerful jewels hidden across the world of Minecraft.
+
+- Jewel of Knowledge: Found in Woodland Mansions
+- Jewel of Foresight: Obtained from killing the Drowned Conjurer
+- Jewel of Aspiration: Obtained from destroying the Rekindled
+- Jewel of Courage: Found atop the Eternal City in The End
+
+Once you found alll four jewels, insert them into the correct slots on the frame and prepare to enter Mythica...
+
+Ps. To leave Mythica you must leave through the orginal portal if which you came through or to create a new one find Charmed Fragments in archeology, to craft Ancient Frames for the portal and Spectral Flames to light it.
+
 
 # Biomes
-Mythica's biomes each have a different landscape or theme, so enjoy exploring a diverse dimension filled with a lot of mysteries.
 
 ## Great Plains
 ![Great Plains #J677](https://github.com/user-attachments/assets/d1941977-6f2d-47cc-9c0a-255d7fc767f5)
