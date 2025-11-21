@@ -63,7 +63,9 @@ The second shortsword is the Silver Shortsword. If your target is an undead mob 
 ### Mythican Cow
 ![Mythican Cow Icon #J677](https://github.com/user-attachments/assets/9475550c-8251-4729-b26c-77e13093d474)
 
-Health ♥ : 10
+> Health ♥ : 10
+
+> Drops:
 * 0 - 2 Leather
 * 0 - 2 Moss Block
 * 1 - 3 Beef
@@ -73,8 +75,9 @@ A cow that resides in the forests and plains of Mythica found in groups of 4.
 ### Moogloom
 ![Moogloom Icon #J677](https://github.com/user-attachments/assets/a95ffe76-6e7c-4bef-add9-541a0cb9bae1)
 
-Health ♥ : 10
-Drops:
+> Health ♥ : 10
+
+> Drops:
 * 0 - 2 Leather
 * 1 - 3 Beef
 * 1 - 5 Alcheshrooms (When Sheared)
@@ -84,8 +87,9 @@ These strange bovines are covered in Alcheshrooms. Shearing them will turn them 
 ### Chimeric
 ![Chimeric Icon #J677](https://github.com/user-attachments/assets/c20ef40c-d3ee-46f0-b204-6511bc794e73)
 
-Health ♥ : 12
-Drops:
+> Health ♥ : 12
+
+> Drops:
 * 0 - 2 Purple Wool
 * 0 - 2 Magenta Wool
 
@@ -94,14 +98,14 @@ Small mythical creatures found across Mythica, they can be bread using Mythic Be
 ### Archaic
 ![Archaic Icon #J677](https://github.com/user-attachments/assets/84232dc0-a1cb-49e4-9265-8326ee54562b)
 
-Health ♥ : 50
+> Health ♥ : 50
 
 Great ancient turtle-like creatures that swim their way through the air, travelling across Mythica. After some preperations you can even ride them. First you must shear the most off of them, then saddle them. After that you can fly across Mythica using the Archaic's ability to dash through the air!
 
 ### Forest Fai
 ![Forest Fai Icon #J677](https://github.com/user-attachments/assets/f4d237e2-c643-47eb-aa0d-f873879b2413)
 
-Health ♥ : 10
+> Health ♥ : 10
 
 THese distant releatives of the Allay can be found flying around Mythica's forests. However unlike the Allay they won't search for items. Instead giving them a jewel will cause them to follow you around, constatlly giving you a benefical effect!
 
@@ -112,16 +116,18 @@ THese distant releatives of the Allay can be found flying around Mythica's fores
 ### Slabling
 ![Slabling Icon #J677](https://github.com/user-attachments/assets/054088d9-8e35-457b-a33f-46f88f88db80)
 
-Health ♥ : 12
+> Health ♥ : 12
 
 Little ancient golems that would help the Mythicans with large tasks. However due to the Shattering and the Departed destroying all of the remaining Mythicans, these little golems now hide in ruins gathering any scrap or trinkets they can find. You can barter with them using Bismuth to gain intresting items and even rarely a legendary weapon.
 
 ### Devourer
 ![Devourer Icon #J677](https://github.com/user-attachments/assets/aa51f8de-8248-4e4c-8d6f-370dd7b93f5e)
 
-Health ♥ : 30
-Attack 🗡 : 4
-Drops:
+> Health ♥ : 30
+
+> Attack 🗡 : 4
+
+> Drops:
 * 0 - 2 Bone
 * 0 - 3 Devil Leg
 
@@ -130,9 +136,11 @@ Devourers are ravenous creatures that roam the forests. They are always hungry a
 ### Departed 
 ![Departed Icon #J677](https://github.com/user-attachments/assets/a324b991-8f4d-463a-90d7-694e82f80d52)
 
-Health ♥ : 30
-Attack 🗡 : 4
-Drops:
+> Health ♥ : 30
+
+> Attack 🗡 : 4
+
+> Drops:
 * 0 - 1 Cobalt Nugget
 * 0 - 1 Mythic Berries
 * Sometimes their weapon
@@ -142,9 +150,11 @@ What a terrible sight... Departed are undead creatures that have come from the v
 ### Departed Knight
 ![Departed Knight Icon #J677](https://github.com/user-attachments/assets/2820e6f5-1484-4595-9139-fd4e6c1bc77b)
 
-Health ♥ : 50 
-Attack 🗡 : 5
-Drops:
+> Health ♥ : 50 
+
+> Attack 🗡 : 5
+
+> Drops:
 * 0 - 1 Cobalt Nugget
 * 1 - 2 Bismuth
 * 0 - 1 Mythic Berries
@@ -155,21 +165,24 @@ Captains of the Departed Army, not only do they wield a sword but are proficent 
 ### Desolate 
 ![Desolate Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/d104eed9-0313-4da0-b495-7e88e96f6501)
 
-Health ♥ : 20 
-Attack 🗡 : 2     
-Drops:
+> Health ♥ : 20 
+
+> Attack 🗡 : 2     
+
+> Drops:
 * 0 - 3 Snowball
 * 0 - 2 Bone
 
 Undead that fly around the enchanted glaciers and throw snowballs at their victims. These snowballs have increased knockback, which makes travelling the Enchanted Glaciers a challenge.
 
-
 ### Night Wolf
-![Night Wolf Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/7cd2e6e1-0e24-4639-a7bf-9cccba92af28)
+![Night Wolf Icon #J677](https://github.com/user-attachments/assets/fc500395-3761-449b-a40e-9ba20972cf32)
 
-Health ♥ : 10 
-Attack 🗡 : 3     
-Drops:
+> Health ♥ : 10 
+
+> Attack 🗡 : 3    
+ 
+> Drops:
 * 0 - 2 Rotten Flesh
 * 0 - 2 Bone
 
@@ -178,19 +191,38 @@ Undead wolves that roam in the darkness of Mythica's depths. If you are bitten y
 ### Silver Construct
 ![Silver Construct Icon #J677](https://github.com/user-attachments/assets/ff3d2ac7-a589-45e0-bfaa-02bb198003f8)
 
-Health ♥ : 100
-Attack 🗡 : 3
+> Health ♥ : 100
 
-Silver constructs tasked with protecting Mythican Complexes. If their target is close enough they will slam both fists into the ground causing a shockwave that will apply significant damage and knockback to nearby entities.
+> Attack 🗡 : 3
 
-## Runestone Golem![Runestone Golem Icon #J677](https://github.com/user-attachments/assets/1b6d66e2-6e63-469b-9048-2e73a4043557)
-Health ♥ : 400
-Attack 🗡 : 5
+> Drops:
+* 2 - 5 Shattered Silver Ingot
+* 2 - 5 Iron Nugget
 
-Runestone Golems were created to protect Mythica, however because of the Shattering they have gone berserk and will attack any intruders. They have four Runestone Pillars that protect them from taking damage, so if you want to defeat one you must take them out first.
+Metallic golems that guard the once great temples. If their target is close enough they will slam both fists into the ground causing a shockwave that will apply significant damage and knockback to nearby entities.
 
-**Rock Throw**: The Runestone Golem takes a rock out of the ground and throws it at the player. Upon being hit it will inflict poison. If it misses it will spawn a ring of particles that inflict anyone who walks in it with slowness.
+## Runestone Golem
+![Runestone Golem Icon #J677](https://github.com/user-attachments/assets/1b6d66e2-6e63-469b-9048-2e73a4043557)
 
-**Ancient Vines**: The Runestone Golem summons a line of vines that deal damage to its target. If the target is close enough it will summon a ring of vines around the golem itself.
+> Health ♥ : 400
 
-When defeated the Runestone Golem will drop Runestone Slates & a Mythica Key. Using Runestone Slates you can upgrade your Mythril into Runic Armor: Runic Armor will regenerate the wearer on low health, while the Runic Weapons will have a chance to life steal from any targets.
+> Attack 🗡 : 5
+
+> Drops:
+* 1 - 2 Runestone Slate
+
+Runestone Golems were created to protect Mythica, however because of the Shattering they have gone berserk and will attack anything that dares awaken it.
+
+**Melee Attack**: Slams both fists into the ground knocking back all targets.
+
+**Crystal Attack**: Stomps the ground, summoning lines of Runestone Crystals.
+
+**Summon Cores**: Summons three Runestone Cores that circle it and launch themselves at its target.
+
+**Shrapnel Crystals**: Summons a massive amount of explosive crystals that spread Runestone Shards across the arena. Walking into these shards will deal damage.
+
+**Aura Summon**: Summons an massive aura of runic energy while firing cores at its target. Hide behind the sword statues to hide its attacks.
+
+**Blight Calling**: Summons four Blight Crystals that constally heal it, hit each of these crystals ten times to destroy them.
+
+On death the Runestone Golem will drop Runestone Slates which can be used to upgrade Mythril gear into Runic gear.
