@@ -1,6 +1,7 @@
 # Welcome to the Adventurer's Beyond Wiki!
 
 <img width="812" height="457" alt="beyond_small" src="https://github.com/user-attachments/assets/c40b1e65-b91e-4915-badb-27ada500f17b" />
+
 This is documention on the entirety of the Adventurer's Beyond Mod. So if you find yourself lost or confused make sure to look around for any awnsers you may have!
 
 ## [**Basics**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Basics)
