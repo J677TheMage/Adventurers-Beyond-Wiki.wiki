@@ -1,65 +1,100 @@
 # Biomes
 
-![Ashed Wastes #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/ce82f417-7f6f-4509-ba3c-bcd17fd9d988)
 ## Ashed Wastes
+![Ashed Wastes #J677](https://github.com/user-attachments/assets/07985b1e-60d1-4272-b4fd-385d3c7dd4e2)
 
-These are huge areas of Nether Wastes that have a extremely heavy layer of ash covering the ground. Most of the netherrack here has been turned a pale grayish-blue due to the huge amounts of volcanic ash.
+These are huge areas of Nether Wastes that have a extremely heavy layer of ash covering the ground. All of the netherrack here has been turned a pale grayish-blue due to the huge amounts of volcanic ash and debris that blow over from the Basalt Deltas. 
 
-![Phoenix Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/8ee1ce9d-ffbc-4401-b3e8-434854c5b965)
 ## Phoenix Forest
+![Phoenix Forest #J677](https://github.com/user-attachments/assets/5ed68d0d-8ca9-43c4-b072-5f4a3fe5d707)
 
-Large wart forests often trap large amounts of heat creating a biome that tends to attract strange flora. Magma Cubes can be found all over the biome along with your standard striders & zombified piglins.
-
-![Nether Hollows #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/4bfa93f7-317b-41f7-a8ab-7cdaec575997)
-## Nether Hollows
-
-Sulfuric areas that are for the most part, completely barren; This is due too the toxic nature of the biome preventing anything from being able to live or grow in the area. Though judging from the giant fossils this wasn't always the case.
+One of the Nether's many wart forests. These ones can be found in more hotter regions of the already burning hellscape. Fiery Flora and Mobs make this place their home.
 
 # Blocks & Items
 
-## Hollow Stone & Spectral Sulfur
-All across the Nether Hollows you will find the native rock: Hollow Stone; However in some parts, this hollow stone may have some sulfur veins across it.
-Mining this spectral variant will have a chance to drop Spectral Sulfur. You can use Spectral Sulfur to light fires on Hollow Stone or craft it into spectral torches, lanterns or campfires. You can also use it as a way to craft Spectral Arrows.
+## Spectral Sulfur
+In the Ashed Wastes you may come across a small formation of Sphalerite, while searching these you may come across its spectral variant. Mining this spectral variant will have a chance to drop Spectral Sulfur. You can use Spectral Sulfur to craft it into spectral torches, lanterns, campfires and even combine it with a Charmed Fragment to create Spectral Embers, a way to light portals created in Mythica.
 
 ## Blaze Blooms
 Strange flora that live in the Phoenix Forest, when walking onto these flowers they will set you on fire for a few seconds. You can of craft them into orange dye or use them for a suspicous stew recipe that gives you slight fire restistance.
 
 ## Glowing Warts
-Found in the Soul Sand Valley, Glowing Warts can be used for several things. You can use them like normal nether wart to brew awkward potions, or use them  to turn vile tonics into Potions of Assimilation. Otherwise they also serve as a way to make Spectral Arrows.
+Found in the Soul Sand Valley, Glowing Warts can be used for several things. You can use them like normal nether wart to brew awkward potions.
 
 ## Molten Fragments
-Dropped by Inflameds, Molten Fragments can be used to awaken a once dormant protector; Otherwise they can be used to craft Moltarium, a tier above netherite. Not only cannot be burned in lava, but grants the wearer of a full set permanant fire resistance.
+Dropped by Inflames, Molten Fragments can be used with Magma Tears to craft Moltarium. Upgrading Netherite with Moltarium will create a gear set that not only cannot be burned in lava, but grants the wearer of a full set permanant fire resistance.
 
 # Mobs
 
-### Piglin Explorer![Piglin Explorer Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/317d8997-0407-4e04-b81b-24909a9a4bd3)
-Health ♥ : 20 | Attack 🗡 : 2
+### Piglin Explorer
+![Piglin Explorer Icon #J677](https://github.com/user-attachments/assets/f5658501-fc48-4f4c-92ad-f34bf2eb3774)
 
-Found in Nether Mines, these are the remenants of the Piglins that mined all of the Nether's orginal Netherite. They wield golden pickaxes and will attack on sight. Killing one may make it drop the golden treasure it has in its pack.
+> Health ♥ : 20 
 
-### Crimson Warrior![Crimson Warrior Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/94034610-daea-499d-87dd-c4936480776e)
-Health ♥ : 50 | Attack 🗡 : 7
+> Attack 🗡 : 6
 
-The guardians of a huge bastion fortress known as the Nether Citadel. They stay at their posts unless they spot a intruder; If their target dies or gets out of range, they will try to return to the place they where stationed.
+> Drops:
+* 3 - 12 Gold Nuggets
 
-### Inflamed![Inflamed Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/32995ded-8592-41af-bcff-3f50c96c8b97)
-Health ♥ : 20 | Attack 🗡 : 3
+Traveling Piglins that roam the Nether in search of rare riches. Like most piglins they'll attack you if your not wearing gold. Bartering with them will sometimes net you their Corroded Machete along with alot of other new trades.
 
-A blaze like creature that spawns in the Nether Citadel. They used there clubbed tails to attack any intruders to their fortress. When defeated there is a chance for them to drop Molten Fragments, these can be used to awkaken the Rekindled Protector.
+### Molten Guard
+![Molten Guard Icon #J677](https://github.com/user-attachments/assets/cf5e5fb1-f19b-41c9-ada1-2702d4981682)
 
-## Boss: Rekindled Protector![Rekindled Protector Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/a6e2b96a-70cd-49ae-81ee-86ebe5fec076)
-Health ♥ : 500 | Attack 🗡 : Fireballs & Fire
+> Health ♥ : 50  
 
-The dormant protecter of the Nether Citadel. You can reawaken it by using a Molten Fragment on a Nether Altar located at the center of the citadel. Once its rewoken it will begin to attack using a volley of fire, magma, and projectiles. Any attempts to use fire resistance will make it clear the effect.
-Once it reaches haft health it will gain a shield protecting it from all projectiles.
+> Attack 🗡 : 7
 
-**Fire Throw:**
-The Rekindled Protector will either shoot a large group of fireballs, or a huge chunk of magma at the player.
+The guardians of the huge Blazing Bastion, one of the last intact Piglin bastions that used to span the nether. They guard all treasures rooms and also a strange Nether Reactor in the center of the bastion.
 
-**Firewall:**
-The Rekindled Protector summons a small circle of fire blocks around it if the player is close enough.
+### Inflamed
+![Inflamed Icon #J677](https://github.com/user-attachments/assets/95baec27-dc76-43aa-8391-cbd5352f803c)
+
+> Health ♥ : 20 
+
+> Attack 🗡 : 2
+
+> Drops:
+* 0 - 1 Molten Fragment
+
+Piglins that work on the ancient machinery that still survives in the harsh climate of the Nether. They wear a mask of pure Netherite to protect themselves from any stray scrap or flames, and can be extremelly violent when it comes to fighting agianst intruders.
+
+### Igniter
+![Igniter Icon #J677](https://github.com/user-attachments/assets/a0253d13-2ee3-4c96-9879-c011ff55f668)
+
+> Health ♥ : 10
+
+Blaze Statues that will shoot fireballs at their targets
+
+## Rekindled
+![Rekindled Icon #J677](https://github.com/user-attachments/assets/66d304a3-66fb-43f0-8c57-bf161ee4066e)
+
+> Health ♥ : 400
+
+> Drops:
+* 0 - 2 Netherite Scrap
+* 0 - 2 Molten Fragment
+* 0 - 5 Nether Bricks
+* 1 - 2 Magma Tear
+* 1 Jewel of Aspiration
+
+The Core of the Blazing Bastion, and the source of its remaining energy. This mechanical monstrosity uses a wide varierty of ranged attacks against its target and cannot be easily breached due to it being made of Netherite. The only way to destroy it is to get it to Overheat and leave itself vulnerable.
+
+**How to Defeat**
+The Rekindled will unleash a wave of three random attacks, if you survive these it will then launch a slow moving, glowing fireball at its you. Hitting this fireball back will cause it to explode on the Rekindled, drastically overheating it. The Rekindled will then enter a Overheated phase for a short time allowing you to deal damage to it. Be warned however as the Rekindled will summon several mobs as a back-up to protect itself.
+
+Once it reaches haft health, it will summon four Igniters that constally shield and heal it. You must take down these Igniters and avoid its attacks to stop it from healing. After taking all four Igniters down the Rekindled will once again overheat. Notice: The Rekindled will only have this attack happen once, even if it heals past haft health it will not resummon the healing igniters after it has already done so.
+
+**Mortar:**
+The Rekindled will either shoot out several flaming mortars.
+
+**Rapidfire:**
+Several eruptions of fire will emerge around the Rekindled while it starts shooting constant fireballs at you.
+
+**Scorch:**
+The Rekindled's four furnaces will start spitting out large flames, and several magma cracks will appear below the player. Make sure to dodge the magma cracks before they erupt into a huge pillar of fire!
 
 **Eruption:**
-Fires several large chunks of magma around it.
+Like the rapidfire attack several eruptions of fire will emerge around the Rekindled, however this time the Rekindled will shoot out a massive, glowing, slow moving fireball. Hitting this fireball back at the Rekindled will cause it to Overheat!
 
-When defeated the Rekindled Protector may drop Netherite Scrap, Molten Fragments and/or Nether Bricks. They will also always drop Magma Tears, a vital ingrediant in making Moltarium Ingots.
+When defeated the Rekindled may drop Netherite Scrap, Molten Fragment and/or Nether Bricks. They will also always drop Magma Tears, a vital ingrediant in making Moltarium Ingots and the Jewel of Aspiration, one of the four jewels needed to enter Mythica.
