@@ -1,6 +1,7 @@
 # Welcome to the Adventurer's Beyond Wiki!
 
-<img width="812" height="457" alt="beyond_small" src="https://github.com/user-attachments/assets/c40b1e65-b91e-4915-badb-27ada500f17b" />
+
+![Adventurer's Beyond #J677](https://github.com/user-attachments/assets/2c612c4a-d1a0-48d0-95a4-ad96cebabf4e)
 
 Adventure’s Beyond is a minecraft overhaul mod that mainly focuses on Exploring and Building, from updating the lush forests, to new End biomes, all the way to an entirely new shattered dimension! Be wary however because you're not alone in this world… Many new creatures now roam this world, and not all of them are peaceful. Illagers, Undead and Piglins alike seek to find the legendary power hidden in a failing dimension that was sealed away long ago, and with this power they won’t be your normal every day foes! Find huge dungeons, and fight dangerous bosses as you make your way into Mythica, the shattered dimension!
 
@@ -24,12 +25,14 @@ Notice: Adventurer’s Beyond is still early in development, many future updates
 
 Credit: Thank you to: Luca_Plays_MC, Minecrafter10081, GrayJacksonrddb, & ArwenOC
 
+![Border #J677](https://github.com/user-attachments/assets/4e886ca3-9b99-487c-aed7-76c9e18d79b9)
+
 ## [**Basics**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Basics)
 
 ### [Getting Started](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Basics#getting-started)
 A quick overview of the mod.
 
-***
+![Border #J677](https://github.com/user-attachments/assets/4e886ca3-9b99-487c-aed7-76c9e18d79b9)
 
 ## [**The Overworld**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Overworld)
 Changes and additions to the Overworld Dimension
@@ -40,7 +43,8 @@ Changes and additions to the Overworld Dimension
 
 ### [Mobs](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Overworld#mobs)
 
-***
+![Border #J677](https://github.com/user-attachments/assets/4e886ca3-9b99-487c-aed7-76c9e18d79b9)
+
 ## [**The Nether**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-Nether)
 Changes and additions to The Nether Dimension
 
@@ -50,7 +54,8 @@ Changes and additions to The Nether Dimension
 
 ### [Mobs](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-Nether#mobs)
 
-***
+![Border #J677](https://github.com/user-attachments/assets/4e886ca3-9b99-487c-aed7-76c9e18d79b9)
+
 ## [**The End**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End)
 Changes and additions to The End Dimension
 
@@ -59,7 +64,9 @@ Changes and additions to The End Dimension
 ### [Blocks & Items](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End#blocks--items)
 
 ### [Mobs](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/The-End#mobs)
-***
+
+![Border #J677](https://github.com/user-attachments/assets/4e886ca3-9b99-487c-aed7-76c9e18d79b9)
+
 ## [**Mythica**](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/wiki/Mythica)
 Explore a an ancient dimension thats been shattered into several floating islands!
 
