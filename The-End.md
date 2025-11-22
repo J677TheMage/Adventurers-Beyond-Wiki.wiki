@@ -1,25 +1,25 @@
 # Biomes
 
-![End Wilderness #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9c5281d2-be2e-48bb-b01b-14a78b974016)
 
 ## End Wilderness
+![End Wilderness #J677](https://github.com/user-attachments/assets/aa2e0224-0cc1-4198-a908-1196f779ab05)
 
 Areas of the End that have strange, twisted trees and patches of pale grass. The trees known as Ender Pines, can provide a good source of wood for those who want to settle in the End.
 
-![Orchestal Grove#J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2a6e4f60-7b2e-4dc3-ba48-616a2a17b607)
 ## Orchestal Grove
+![Orchestal Grove#J677](https://github.com/user-attachments/assets/13c865a0-b9e4-46cf-a35b-f3d13db50862)
 
-Despite its name, due to the End's nature its not much of a forest. The ground is heavily covered in Vacant Elora and the forest consists of mostly Chorus Trees with a few Chorus Plants here and there. 
+A forested grove filled with the little life that can inhabit the End, including giant mutated Choruses known as Orchestral Trees.
 
-![Gloomy Barrens #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/3e1d82b6-01fb-4cf3-ab05-d6d65d85150e)
 ## Gloomy Barrens
+![Gloomy Barrens #J677](https://github.com/user-attachments/assets/7cc6ff2e-2994-460d-83c1-6317f2c6595a)
 
-These muddy areas of the End tend to be found near Chorus Forest. The ground is mostly barren covered with a layer of silt, but may give way to a lake of a strange fluid called Erraticum.
+These muddy areas of the End tend to be found near Orchestral Groves. The ground is mostly barren covered with a layer of Gloam and small puddles of Erratica.
 
-![Corrupted End Islands #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/6d888380-a685-4ecd-848b-e731f90c7ecd)
-## Corrupted End Islands
+## Corrupted Heights
+![Corrupted Heights #J677](https://github.com/user-attachments/assets/974b1b5b-399a-484d-97d5-9b2fc9e51207)
 
-Unlike the small end islands that float above the end, the Corrupted End islands are huge with a small forest of Corrupted Elora & trees. It is unknown why the islands seem to take on this strange nature.
+Unlike the small end islands that float above the end, the Corrupted Heights are huge with a small forest of Corrupted Elora & trees.
 
 # Blocks & Items
 
@@ -61,4 +61,5 @@ Health ♥ : 25
 Attack 🗡 : 2
 
 These strange, stardusted infused, obsidian constructs are found guarding Eternal Cities and Celestial Sancturies in large groups. When a intruder enters the area they'll immediantly start attacking.
+
 
