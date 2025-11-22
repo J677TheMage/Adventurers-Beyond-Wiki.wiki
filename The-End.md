@@ -6,8 +6,8 @@
 
 Areas of the End that have strange, twisted trees and patches of pale grass. The trees known as Ender Pines, can provide a good source of wood for those who want to settle in the End.
 
-![Chorus Forest #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2a6e4f60-7b2e-4dc3-ba48-616a2a17b607)
-## Chorus Forest
+![Orchestal Grove#J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2a6e4f60-7b2e-4dc3-ba48-616a2a17b607)
+## Orchestal Grove
 
 Despite its name, due to the End's nature its not much of a forest. The ground is heavily covered in Vacant Elora and the forest consists of mostly Chorus Trees with a few Chorus Plants here and there. 
 
@@ -23,53 +23,42 @@ Unlike the small end islands that float above the end, the Corrupted End islands
 
 # Blocks & Items
 
-## Gloomy Silt
-Found everywhere in the Gloomy Barrens, Gloomy Silt can be used to either plant End flora, or can be broken for Gloomy Silt Balls. You can put these clumps of silt on a campfire to bake them into Silt Sherds. Using these sherds you can craft a new type of decorated pot.
+## Gloam
+Found everywhere in the Gloomy Barrens, Gloam can be used to either plant End flora, or can be broken for Gloam Balls. You can put these clumps of Gloam on a campfire to bake them into Gloomy Sherds. Using these sherds you can craft a new type of decorated pot.
 
 ## Barrenrock
 Found in large clusters in the Gloomy Barrens, Barrenrock is a way to craft stone tools and other needed stone resources via only The End. You can also craft Barrenrock into polished & brick variants.
 
-## Erraticum
-A strange glowing fluid that can be found within pools in the Gloomy Barrens. It won't deal damage to anything that goes into it, but like lava cannot be boated on. You can use Erraticum & other fluids for making block generations like how you would use water and lava for a cobble generator.
+## Erratica
+A strange glowing fluid that can be found within pools in the Gloomy Barrens. You can use Erratica & other fluids for making block generations like how you would use water and lava for a cobble generator.
 
 ## Vilenite
 Found in giant obsidian geodes, Vilenite is a strange metallic resources that has a odd yet familar look. You can craft it into cut, dark & light variants.
 
 ## Voidarium
-Found in and near the bottom of End islands, Voidarium is helpful for those who are having a hard time with Netherite. They are slightly stronger than diamonds can by upgrading them with Celestial Plating you can make Eternal Armor. While Eternal gear isn't as good as later in game armors, it has extremely high durability.
+Found in and near the bottom of End islands, Voidarium is helpful for those who are having a hard time with Netherite. They are slightly stronger than diamonds and have the extra benefits of applying weekness to mobs and giving haste while your in the End. Wearing a full set of Voidarium armor will give you an ability to teleport away when your low on health.
 
-## Jadite Pieces, Shadowed Clusters, & Devoid Minerals
-Found by doing archeology in several structures across The End, you can use these items to craft special gear. By using Shadowed Clusters & Obsidian Fragments you can craft an Obsidian Claymore. By using Devoid Minerals & Shadowed Clusters you can craft Void Touched Blades. Lastly, by using Jadite and Obsidian Fragments you can craft a Obsidian Dagger. Most of these recipes also require a ruined hilt, which can be also found by doing archeology.
+## Jadite Pieces, Shadowed Clusters
+Found by doing archeology in several structures across The End, you can use these items to craft special gear. By using Shadowed Clusters & Obsidian Fragments you can craft an Obsidian Claymore. And by using Jadite and Obsidian Fragments you can craft a Obsidian Dagger. Most of these recipes also require a ruined hilt, which can be also found by doing archeology.
 
-## Vile Tonic & Luminescent Brew
-Very old potions found in End archeology, drinking them will give you Void Touched and Glowing respectively. You can use Vile Tonics & Glowing Wart in a brewing stand to make Potions of Assimilation which increases the players max health temporary. Luminescent Brew can also be made by brewing Luminescent Goop into Thick Potions.
+## End Brews & Potions
+Very old potions found in structures and archeology, drinking them will give you Void Touched and Glowing respectively. By brewing a Shulker Shell with a Thick Potion you can make a Potion of Assimilation, which gives the user invulnerability to Levitation and added resistance.
 
 # Mobs
 
-### Watchling![Watchling Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/9ce1bdad-03c2-4939-aff6-7454ae4115d4)
-Health ♥ : 20 | Attack 🗡 : 4
+### Watchling
+![Watchling Icon #J677](https://github.com/user-attachments/assets/0e6ceacd-274a-4452-882d-409b392f6267)
 
-Watchlings spawn in End Wilderness & Chorus Forests in groups of 1 - 3. Unlike Enderman, Watchlings are slow, always hostile, and only teleport when they are on fire or to avoid projectiles. Despite this if you get caught in a large group of them you may be in big trouble.
+Health ♥ : 20 
+Attack 🗡 : 4
 
-### Sentry![Sentry Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/32666da0-9758-49b3-9932-0e190bbf59be)
-Health ♥ : 40 | Attack 🗡 : Shulker Bullets
+Watchlings spawn in End Wilderness & Orchestral Groves. Unlike Enderman, Watchlings are slow, always hostile, and only teleport when they are on fire or to avoid projectiles.
 
-Sentries shells are made of obsidian, making them even harder to defeat than a normal Shulker. They are found guarding the Eternal City, an End City made of obsidian. When defeated they have a chance of dropping shulker shells and/or obsidian fragments.
+### Ethereal
+![Ethereal #J677](https://github.com/user-attachments/assets/ebb3628f-a8d1-4c1d-8149-bc0df8cd4b61)
 
-### Ethereal![Ethereal Placeholder #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/0ee3202e-4a7f-4eef-98f0-fcc44d1dccca)
-Health ♥ : 25 | Attack 🗡 : 2
+Health ♥ : 25
+Attack 🗡 : 2
 
-These strange constructs are found guarding Sub-terrianian End Cities, Eternal Cities and Celestial Sancturies in large groups. They are seemingly made of crying obsidian and enchanted with strange runes. Despite what they are made of, if you pick them off one by one you will easily defeat them.
+These strange, stardusted infused, obsidian constructs are found guarding Eternal Cities and Celestial Sancturies in large groups. When a intruder enters the area they'll immediantly start attacking.
 
-## Boss: Celestial Guardian![Celestial Guardian Icon #J677](https://github.com/J677TheMage/Adventurers-Beyond-Wiki/assets/98186921/2c3bde73-8909-412f-875b-08083f7305e5)
-Health ♥ : 500 | Attack 🗡 : 4
-
-Found atop of Celestial Sancturies, the Celestial Guardian is a heavily modified Ethereal, with its armor being bulked up with End Stone & gilded with Jadite. Its strength is several times that of a normal Ethereal possibly due to the replacement of crying obsidian to pure obsidian.
-
-**Shulker Storm**
-The Celestial Guardian fires several shulker bullets at once all targeted on the player.
-
-**Rune Storm**
-The Celestial Guardian summons several runes around it, stepping in these runes will launch the player high up.
-
-When defeated the Celestial Guardian will drop a few Celestial Platings. These can be used to either upgrade Voidarium into Eternal Armor, or craft a Celestial Shield which can be charged to create a explosion that inflicts nearby entities with Void Touched.
