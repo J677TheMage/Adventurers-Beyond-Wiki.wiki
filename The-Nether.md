@@ -98,3 +98,5 @@ The Rekindled's four furnaces will start spitting out large flames, and several 
 Like the rapidfire attack several eruptions of fire will emerge around the Rekindled, however this time the Rekindled will shoot out a massive, glowing, slow moving fireball. Hitting this fireball back at the Rekindled will cause it to Overheat!
 
 When defeated the Rekindled may drop Netherite Scrap, Molten Fragment and/or Nether Bricks. They will also always drop Magma Tears, a vital ingrediant in making Moltarium Ingots and the Jewel of Aspiration, one of the four jewels needed to enter Mythica.
+
+[Rekindled Boss Fight!](https://www.youtube.com/watch?v=eX58uVAbVHc)
