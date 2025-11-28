@@ -5,6 +5,8 @@
 
 Adventure’s Beyond is a minecraft overhaul mod that mainly focuses on Exploring and Building, from updating the lush forests, to new End biomes, all the way to an entirely new shattered dimension! Be wary however because you're not alone in this world… Many new creatures now roam this world, and not all of them are peaceful. Illagers, Undead and Piglins alike seek to find the legendary power hidden in a failing dimension that was sealed away long ago, and with this power they won’t be your normal every day foes! Find huge dungeons, and fight dangerous bosses as you make your way into Mythica, the shattered dimension!
 
+Boss damages and max health can be changed using the config.
+
 Notice: Adventurer’s Beyond is still early in development, many future updates are planned for the mod so stay tuned!
 
 > Biome reworks/addons: From a wide range of flowers to the new Magnolia and Willow trees, the overworld and other dimensions will continue to be updated with more and more features to existing biomes.
